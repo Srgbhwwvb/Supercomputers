@@ -20,7 +20,7 @@ bin/mpi: src/cpu.cpp $(HEADERS) | bin
 	$(MPICXX) $(CXXFLAGS) -Wno-unknown-pragmas -DUSE_MPI $< -o $@
 bin/hybrid: src/cpu.cpp $(HEADERS) | bin
 	$(MPICXX) $(CXXFLAGS) -DUSE_MPI -fopenmp $< -o $@
-bin/seq_original: original/main_seq.cpp | bin
+bin/seq_original: ../sequential/main_seq.cpp | bin
 	$(CXX) $(CXXFLAGS) $< -o $@
 bin/compare: src/compare.cpp | bin
 	$(CXX) $(CXXFLAGS) $< -o $@
