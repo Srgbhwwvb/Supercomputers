@@ -1,0 +1,14 @@
+bin/
+logs/
+results/
+*.o
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.xdv
+.DS_Store
+*.ppk
+*.pem
+*.key

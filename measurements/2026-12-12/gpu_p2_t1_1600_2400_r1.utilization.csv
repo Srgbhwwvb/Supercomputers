@@ -1,0 +1,5 @@
+timestamp, index, name, utilization.gpu [%], utilization.memory [%], memory.used [MiB], memory.total [MiB]
+2026/12/12 19:55:26.069, 0, Tesla P100-SXM2-16GB, 0 %, 0 %, 10 MiB, 16280 MiB
+2026/12/12 19:55:26.070, 1, Tesla P100-SXM2-16GB, 0 %, 0 %, 10 MiB, 16280 MiB
+2026/12/12 19:55:27.070, 0, Tesla P100-SXM2-16GB, 69 %, 51 %, 215 MiB, 16280 MiB
+2026/12/12 19:55:27.071, 1, Tesla P100-SXM2-16GB, 71 %, 54 %, 215 MiB, 16280 MiB
